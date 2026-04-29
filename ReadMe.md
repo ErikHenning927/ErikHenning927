@@ -1,18 +1,25 @@
-# 💫 About Me:
-🔍 Sobre Mim<br><br>Olá! Sou um profissional que esta sempre se atualizando na área de dados, com uma forte base em Python, SQL, API's e desenvolvimento web. Minha experiência abrange desde a manipulação de grandes conjuntos de dados com Pandas ,Numpy e SQL até a implementação de soluções baseadas em cloud usando Docker e Google Cloud Platform.<br><br>🌟 Experiência Técnica<br><br>Possuo conhecimento em extração, tratamento e manipulação de dados possibilitando que que as análises sejam feitas de forma ágil e eficiente. Além disso, tenho experiência prática com Docker, o que me permite criar e gerenciar aplicações em ambientes isolados, garantindo a consistência entre diferentes fases de desenvolvimento. A minha experiência com Cloud me permite integrar e aproveitar as capacidades de computação em nuvem para escalar projetos de maneira eficiente.<br><br>💡 Aptidões e Valores<br><br>Minha abordagem ao trabalho é centrada na colaboração, trabalho em equipe, criatividade e inovação constante. Estou sempre em busca de novos desafios e oportunidades para aplicar minha paixão por dados e tecnologia para resolver problemas complexos e gerar valor.
+Desenvolvedor Full Stack & Especialista em Inteligência Artificial
 
+Sou desenvolvedor full stack com foco em construir sistemas inteligentes e escaláveis. Tenho experiência prática em todas as camadas da arquitetura moderna de software: desde frontends responsivos até backends robustos e pipelines de IA de ponta.
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/erikhenning) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/erik-henning/) 
+🔧 Expertise Técnico:
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ErikHenning927&theme=dracula&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=ErikHenning927&theme=dracula&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ErikHenning927&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Backend & APIs — Desenvolvimento com Python (FastAPI, Django, Flask) e Node.js (Fastify, NestJS). Arquitetura RESTful, real-time (Socket.IO), autenticação segura, middleware customizado, ORMs (SQLAlchemy, Django ORM, TypeORM).
 
----
-[![](https://visitcount.itsvg.in/api?id=ErikHenning927&icon=0&color=0)](https://visitcount.itsvg.in)
+Engenharia de IA — Especialista em frameworks modernos de agentes: CrewAI (orquestração de múltiplos agentes), LangGraph (workflows estruturados), LangChain (prompt engineering e RAG), PydanticAI (respostas tipadas). Integração com OpenAI, Gemini e modelos LLM.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Frontend — React com Vite, TailwindCSS e bibliotecas de componentes (Radix UI). Interface intuitivas e performáticas.
+
+Integração de Sistemas — Experiência em integração complexa com SAP e VTEX, processamento de eventos webhook, transformação de dados multi-fonte.
+
+Infraestrutura & DevOps — Docker, Docker Compose, GCP (Cloud Run), CI/CD (CloudBuild), PostgreSQL e SQL Server.
+
+💼 Projetos Principais:
+
+1. Powder Intelligence — Plataforma full-stack de análise inteligente com orquestrador de IA que roteia perguntas para especialistas (financeiro, dados, conversacional). Stack: React + TailwindCSS + Socket.IO (Node.js) + FastAPI (Python) + LangChain + PostgreSQL + Docker.
+
+2. AI Agents Framework — Framework modular para múltiplos paradigmas de agentes IA (CrewAI, LangGraph, Pydantic). Endpoints específicos para cada estratégia com validação de dados robusto.
+
+3. SAP Commerce Hook Service — Middleware complexo para processamento de eventos webhook de e-commerce, integração SAP/VTEX com processamento em background, gerenciamento de transações e reconciliação de dados.
+
+4. Orquestração de Dados — Pipelines com Apache Airflow, processamento de eventos em tempo real com threading seguro.
