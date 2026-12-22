@@ -35,9 +35,9 @@ Especializado em transformar requisitos críticos de negócio (especialmente **e
 | **[Henning](https://github.com/ErikHenning927/henning)** | Workspace neural **Multi-Tenant** para e-commerce: `FORCE ROW LEVEL SECURITY` no PostgreSQL, cofre KMS `AES-256-GCM`, memória `pgvector`, **MCP Hub** e **Generative UI** | React 19 · FastAPI · pgvector · Redis · MCP · Force Graph |
 | **[AI DataOps Copilot](https://github.com/ErikHenning927/ai_engineering)** | Plataforma de engenharia de dados em tempo real + agentes LangGraph: CDC com Debezium, streaming Kafka, analytics no ClickHouse e observabilidade completa | LangGraph · FastAPI · Kafka · ClickHouse · TimescaleDB · Qdrant · Grafana |
 | **[Surucucu Monitor](https://github.com/ErikHenning927/surucucu-monitor)** | Cockpit HUD nativo glassmorphic para Linux (`<0.5%` CPU) com alerta preditivo de VRAM OOM, streaming Docker e CLI gerenciador de portas — publicado no **PyPI** (`pip install surucucu`) | Python · GTK3 · Cairo · NVIDIA CUDA · Docker CLI |
-| **[Surucucu App](https://github.com/ErikHenning927/surucucu-app)** | Assistente pessoal/executivo multi-agente com fila ACID `SKIP LOCKED`, checkpointer Postgres, HITL nativo, MCP, voz Realtime e OpenTelemetry | LangGraph · FastAPI · PostgreSQL · Telegram · React Native · Grafana |
+| **[Webhook Service E-commerce](https://github.com/ErikHenning927/webhookservice)** | Microsserviço de alto desempenho para processamento assíncrono de webhooks de e-commerce com inserção em lote (`fast_executemany`) e modelagem híbrida Star Schema | Python · FastAPI · SQL Server · Star Schema · Docker |
 
-*(Alguns repositórios novos podem estar sendo finalizados/publicados progressivamente — veja detalhes, diagramas de arquitetura e case studies corporativos anonimizados no **[Portfólio](https://erikhenning927.github.io)**.)*
+*(Veja diagramas de arquitetura, screenshots reais e case studies corporativos anonimizados no **[Portfólio](https://erikhenning927.github.io)**.)*
 
 ---
 
